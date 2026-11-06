@@ -1,6 +1,16 @@
 extends: default
 
 rules:
+  # braces, comments, comments-indentation, and octal-values are set to the
+  # values required by ansible-lint: https://docs.ansible.com/projects/lint/rules/yaml/
+  braces:
+    max-spaces-inside: 1
+  comments:
+    min-spaces-from-content: 1
+  comments-indentation: false
   line-length:
     max: 360
+  octal-values:
+    forbid-implicit-octal: true
+    forbid-explicit-octal: true
   truthy: disable
