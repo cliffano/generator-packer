@@ -1,0 +1,6 @@
+# Default code owner
+{{#if (eq github_id "cliffano")}}
+* @{{github_id}}
+{{else}}
+* @cliffano @{{github_id}}/{{github_id}}-developers
+{{/if}}

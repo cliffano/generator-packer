@@ -1,5 +1,9 @@
 export default function (plop) {
 
+  plop.setHelper('eq', function (a, b) {
+    return a === b;
+  });
+
   plop.setHelper('copyrightYear', function () {
     return new Date().getFullYear();
   });
@@ -88,6 +92,7 @@ export default function (plop) {
         templateFiles: [
           'templates/packer-python/.*/*/*/*',
           'templates/packer-python/.*/*/*',
+          'templates/packer-python/.*/*',
           'templates/packer-python/**/.*',
           'templates/packer-python/**/*'
         ]
@@ -120,6 +125,7 @@ export default function (plop) {
         templateFiles: [
           'templates/packer-node/.*/*/*/*',
           'templates/packer-node/.*/*/*',
+          'templates/packer-node/.*/*',
           'templates/packer-node/**/.*',
           'templates/packer-node/**/*'
         ]
@@ -152,6 +158,7 @@ export default function (plop) {
         templateFiles: [
           'templates/packer-multi-arch/.*/*/*/*',
           'templates/packer-multi-arch/.*/*/*',
+          'templates/packer-multi-arch/.*/*',
           'templates/packer-multi-arch/**/.*',
           'templates/packer-multi-arch/**/*'
         ]
